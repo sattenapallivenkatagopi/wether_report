@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #111;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    transition: background 0.8s ease-in-out;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Search Bar */
+.search-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    display: flex;
+    gap: 10px;
+}
+
+.search-container input {
+    flex: 1;
+    padding: 15px 20px;
+    border-radius: 30px;
+    border: none;
+    font-size: 1rem;
+}
+
+.search-container button {
+    padding: 0 20px;
+    border-radius: 30px;
+    border: none;
+    background: #007bff;
+    color: #fff;
+    font-weight: 600;
+}
+
+/* Current Weather */
+.current-weather {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.current-weather img {
+    width: 140px;
+}
+
+.current-weather h1 {
+    font-size: 4rem;
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+.current-weather h2 {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+/* Forecast Scroll */
+.forecast-container {
+    width: 100%;
+    max-width: 900px;
+    overflow-x: auto;
+    display: flex;
+    gap: 15px;
+    padding: 15px 0;
+}
+
+.forecast-card {
+    min-width: 140px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+    text-align: center;
+    padding: 15px;
+    flex-shrink: 0;
+    transition: background 0.2s;
+}
+
+.forecast-card:hover {
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.forecast-card img {
+    width: 60px;
+    margin: 10px 0;
+}
+
+.spinner {
+    margin-top: 50px;
+}
